@@ -1,0 +1,19 @@
+name: Bug Report / Shift Schedule Feedback
+description: Report an issue or suggest a shift template improvement for SwapWake
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: env
+    attributes:
+      label: Platform & OS Version
+      placeholder: "e.g., iPhone 16 Pro (iOS 26.1) / iPhone XR (iOS 18.7) / Android 15"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Shift Cycle & Steps to Reproduce
+      description: Please do NOT include personal contact details or private screenshots.
+    validations:
+      required: true

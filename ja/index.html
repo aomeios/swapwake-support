@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja" data-page="index" data-page-lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>SwapWake — 2勤2休・4勤2休・急なシフト変更も3秒で整う完全オフライン目覚まし</title>
+  <meta name="description" content="SwapWakeは看護師・消防・工場・航空・店舗スタッフなど交代勤務者のための完全オフライン目覚ましアプリです。1〜366日の自由なシフト周期、単発シフト変更、日本の祝日・振替休日自動スキップ、iOS AlarmKitロック画面鳴動、買い切り（¥750）に対応。">
+  <link rel="canonical" href="https://aomeios.github.io/swapwake-support/ja/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://aomeios.github.io/swapwake-support/zh/">
+  <link rel="alternate" hreflang="en" href="https://aomeios.github.io/swapwake-support/en/">
+  <link rel="alternate" hreflang="ja" href="https://aomeios.github.io/swapwake-support/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://aomeios.github.io/swapwake-support/">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="../assets/icon.png" alt="SwapWake アイコン">
+        <span>SwapWake</span>
+        <span class="brand-badge">完全オフライン</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html" class="active">ホーム</a>
+        <a href="#engine">4層判定エンジン</a>
+        <a href="#compare">機能比較</a>
+        <a href="#pricing">料金プラン</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html">プライバシー</a>
+        <a href="./terms.html">利用規約</a>
+      </nav>
+      <div class="lang-switcher" role="navigation" aria-label="言語切り替え">
+        <a href="../zh/index.html" class="lang-btn" data-set-lang="zh">繁体字中国語</a>
+        <a href="../en/index.html" class="lang-btn" data-set-lang="en">英語</a>
+        <a href="./index.html" class="lang-btn active" data-set-lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img src="../assets/icon.png" alt="SwapWake アイコン" class="hero-icon">
+        <div>
+          <span class="eyebrow">⏰ iOS AlarmKit ロック画面貫通・純カレンダー周期・買い切りサブスクなし</span>
+        </div>
+        <h1>シフト周期を3秒で設定。<br><span class="accent-text">急な勤務変更も祝日も、もう鳴り損ねない。</span></h1>
+        <p class="hero-sub">
+          看護師、消防士、工場・プラント技術者、航空クルー、店舗シフト勤務者のために設計。2勤2休・4勤2休・3交代・Pitman 14日周期まで一度設定するだけで自動循環し、休日はしっかり眠れ、出勤日は消音や集中モード中でも確実に鳴動します。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6843149421" target="_blank" rel="noopener noreferrer">
+            <span>App Store で入手（iOS）</span>
+          </a>
+          <a class="btn btn-play" href="#android-early-access" data-open-android-modal>
+            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+              <path d="M4.5 3.4c-.3.32-.5.8-.5 1.4v14.4c0 .6.2 1.08.5 1.4l.08.07L13.1 12.1v-.2L4.58 3.33l-.08.07z" fill="#34d399"/>
+              <path d="M15.94 14.95l-2.84-2.85v-.2l2.84-2.85.07.04 3.36 1.91c.96.54.96 1.43 0 1.98l-3.36 1.91-.07.06z" fill="#fbbf24"/>
+              <path d="M16.01 14.89L13.1 12 4.5 20.6c.32.34.84.38 1.44.04l10.07-5.75z" fill="#f43f5e"/>
+              <path d="M16.01 9.11L5.94 3.36C5.34 3.02 4.82 3.06 4.5 3.4L13.1 12l2.91-2.89z" fill="#38bdf8"/>
+            </svg>
+            <span>Google Play で入手（Android）</span>
+            <span class="btn-badge">近日公開</span>
+          </a>
+          <a class="btn btn-outline" href="./support.html">
+            <span>サポート＆よくある質問 →</span>
+          </a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-pill">
+            <strong>1〜366日カレンダー周期</strong>
+            <span>暦日モジュロ演算によりサマータイムや海外渡航でも1時間のズレゼロ</span>
+          </div>
+          <div class="trust-pill">
+            <strong>単発シフト変更でも周期維持</strong>
+            <span>明日のスキップや時刻変更を1タップで適用し、翌日は自動で元の周期へ復帰</span>
+          </div>
+          <div class="trust-pill">
+            <strong>日本の祝日・振替休日対応</strong>
+            <span>8地域の祝日データを端末に内蔵し、通信ゼロで祝日自動スキップ</span>
+          </div>
+          <div class="trust-pill">
+            <strong>¥750（$4.99）買い切り</strong>
+            <span>無料プランで1グループ永久利用可能・広告ゼロ・月額課金なし</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <div class="container">
+        <div class="section-header">
+          <h2>夜勤明けや早朝でも目に優しいダークコックピット</h2>
+          <p>広告表示ゼロ、バーコード撮影による外出先でのロック事故ゼロ。就寝前3秒で翌日の鳴動予定を確認できます。</p>
+        </div>
+        <div class="showcase-grid">
+          <div class="device-card">
+            <img src="../assets/screen-preset-ja.jpg" width="660" height="1434" alt="SwapWake 3秒シフトテンプレート設定画面" loading="lazy">
+            <h3>3秒で完了するシフトテンプレート</h3>
+            <p>2勤2休・4勤2休・5勤2休・3交代・Pitman 14日などの定番パターンから開始日と起床時刻を選ぶだけ。</p>
+          </div>
+          <div class="device-card">
+            <img src="../assets/screen-home-ja.jpg" width="660" height="1434" alt="SwapWake ホーム画面と明日の単発変更カプセル" loading="lazy">
+            <h3>直近スケジュールと明日変更カプセル</h3>
+            <p>システム予約済みアラーム数と出勤日・休日を一覧表示。上部カプセルから明日の急な休みも即座に反映。</p>
+          </div>
+          <div class="device-card">
+            <img src="../assets/screen-pro-ja.jpg" width="660" height="1434" alt="SwapWake 単日上書きと複数シフトグループ管理" loading="lazy">
+            <h3>元の周期を壊さない単日上書き</h3>
+            <p>急なシフト交代や有給休暇は「上書き中」バッジで明示され、翌日以降は自動的に元のローテーションへ戻ります。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>標準アラームでは解決できない交代勤務の6つの課題を解消</h2>
+          <p>月〜日曜固定のアラームでは4日周期や6日周期に対応できず、毎晩手動でオン・オフを切り替える運用は寝坊ミスの原因になります。</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon">🗓️</div>
+            <h3>1〜366日の自在なローテーション</h3>
+            <p>2勤2休（4日周期）や4勤2休（6日周期）はもちろん、カスタム周期で日勤・準夜勤・夜勤ごとに異なる起床時刻を個別に設定できます。</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔄</div>
+            <h3>1日だけの交代でも基準日は不変</h3>
+            <p>「基本シフト周期」と「単日の臨時上書き」を完全に分離。急な休みや早出・残業を入れても、翌日以降のシフト周期が崩れません。</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎌</div>
+            <h3>オフライン日本の祝日・振替休日</h3>
+            <p>日本の「国民の祝日」および振替休日を含む8地域のカレンダーをアプリ内に内蔵。通信不要で祝日の誤鳴動を自動スキップします。</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔔</div>
+            <h3>消音・集中モード貫通＆予告音</h3>
+            <p>iOS 26.1以降はApple標準のAlarmKitでロック画面に全画面鳴動（iOS 17〜25はローカル通知駆動）。15分前・5分前などの段階プレアラームにも対応。</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">☕</div>
+            <h3>詰まない「5分後の起床確認」</h3>
+            <p>アラーム停止から5分後に確認通知を送信し、60秒以内に応答がない場合のみバックアップアラームを再鳴動。当直室や出張先でもバーコード不要で安心です。</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>一晩中の録音なし・電池消耗ゼロ</h3>
+            <p>睡眠録音によるバッテリー消費や発熱は一切なし。広告・追跡SDKゼロ、端末内JSONバックアップ＆復元に対応しています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="engine" class="section">
+      <div class="container">
+        <div class="arch-box">
+          <div class="section-header" style="margin-bottom: 18px;">
+            <h2>4層決定論的アラーム判定エンジン</h2>
+            <p>毎日の鳴動判定は端末内で厳格な優先順位に従って計算され、タイムゾーン移動や時刻変更時にも自動で冪等再スケジュールされます。</p>
+          </div>
+          <div class="engine-steps">
+            <div class="engine-step">
+              <div class="step-num">優先度 1・単日上書き</div>
+              <h4>シフト交代・有給レイヤー</h4>
+              <p>当日スキップ・時刻変更・休日強制鳴動が最優先で適用され、段階プレアラームも一括で同期更新されます。</p>
+            </div>
+            <div class="engine-step">
+              <div class="step-num">優先度 2・振替出勤日</div>
+              <h4>法定振替出勤レイヤー（Pro）</h4>
+              <p>台湾の弾性補班日など法定振替出勤日に該当する場合、自動的に出勤アラームを有効化して寝坊を防ぎます。</p>
+            </div>
+            <div class="engine-step">
+              <div class="step-num">優先度 3・祝日スキップ</div>
+              <h4>オフライン祝日レイヤー（Pro）</h4>
+              <p>内蔵された日本の祝日・振替休日データを参照し、祝日休みのアラームを通信なしで自動スキップします。</p>
+            </div>
+            <div class="engine-step">
+              <div class="step-num">優先度 4・基本シフト周期</div>
+              <h4>純暦日モジュロ周期レイヤー</h4>
+              <p>開始基準日からの暦日剰余でスロットを算出するため、86,400秒加算による季節時刻ズレが発生しません。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>交代勤務者に SwapWake が選ばれる理由</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th class="col-swapwake">SwapWake</th>
+                <th>OS標準アラーム</th>
+                <th>ミッション・バーコード系</th>
+                <th>クラウド型シフト表アプリ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2勤2休・4勤2休・14日周期</td>
+                <td class="col-swapwake">✅ 1〜366日の任意の周期に完全対応</td>
+                <td>❌ 曜日（月〜日）固定のみ</td>
+                <td>❌ 曜日固定のみが中心</td>
+                <td>⚠️ 予定表示のみで標準級アラームなし</td>
+              </tr>
+              <tr>
+                <td>単発シフト変更後の自動復帰</td>
+                <td class="col-swapwake">✅ 1タップ上書き＆翌日は自動で元通り</td>
+                <td>❌ 手動オフ後の戻し忘れが多発</td>
+                <td>❌ 毎回手動でオン・オフ変更</td>
+                <td>❌ 個別予定の手動編集が必要</td>
+              </tr>
+              <tr>
+                <td>日本の祝日・振替休日の自動スキップ</td>
+                <td class="col-swapwake">✅ 端末内蔵データで完全オフライン対応</td>
+                <td>❌ 非対応</td>
+                <td>❌ 非対応</td>
+                <td>⚠️ 外部カレンダー通信連携が必要</td>
+              </tr>
+              <tr>
+                <td>当直室・外泊時の使いやすさ</td>
+                <td class="col-swapwake">✅ 5分後起床確認でバーコード忘れ事故ゼロ</td>
+                <td>✅ シンプルだが二度寝しやすい</td>
+                <td>❌ 外泊時にバーコードが無く鳴り続ける</td>
+                <td>➖ 二度寝防止機能なし</td>
+              </tr>
+              <tr>
+                <td>料金体系とプライバシー</td>
+                <td class="col-swapwake"><strong>無料プラン永久利用</strong> または <strong>¥750 買い切り</strong></td>
+                <td>無料</td>
+                <td>年額 ¥4,000〜¥8,000＋広告表示</td>
+                <td>月額・年額サブスク＋アカウント必須</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>サブスク疲れに終止符を。無料でもずっと使え、Proは一度きりの買い切り。</h2>
+          <p>ロック画面や就寝前・アラーム停止操作中に広告や課金ポップアップを表示することは一切ありません。</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <span class="plan-pill">永久無料・広告ゼロ</span>
+            <h3>SwapWake 無料プラン</h3>
+            <div class="price-tag">¥0</div>
+            <div class="price-note">アカウント登録不要・クレジットカード不要・広告なし</div>
+            <ul class="check-list">
+              <li><span><strong>1つの完全なシフト周期グループ</strong>（1〜366日テンプレート＆カスタム周期）</span></li>
+              <li><span><strong>明日のワンタップ臨時変更</strong>（スキップ・時刻変更・休日鳴動）</span></li>
+              <li><span><strong>AlarmKit ロック画面鳴動</strong> ＆ 3日間スケジュールプレビュー</span></li>
+              <li><span>ホーム画面ウィジェット ＆ 端末内 JSON バックアップ出力・復元</span></li>
+            </ul>
+          </div>
+          <div class="card card-highlight">
+            <span class="plan-pill">★ 一度きりの購入・永久解放</span>
+            <h3>SwapWake Pro 買い切り版</h3>
+            <div class="price-tag">¥750 <small>買い切り（$4.99 USD）</small></div>
+            <div class="price-note">非消耗型アイテム（com.chris.swapwake.pro.lifetime）・自動更新課金なし</div>
+            <ul class="check-list">
+              <li><span><strong>無制限のシフトグループ作成</strong>（日勤・夜勤・掛け持ちシフトの併用）</span></li>
+              <li><span><strong>14日間ローリング表示</strong> ＆ カレンダーからの任意日上書き予約</span></li>
+              <li><span><strong>日本の祝日・振替休日を含む8地域の自動スキップ</strong></span></li>
+              <li><span><strong>段階プレアラーム</strong>・<strong>停止5分後の起床確認</strong>・Pro専用アラーム音</span></li>
+              <li><span>機種変更時も同一Apple IDでいつでも無料で「購入を復元」可能</span></li>
+            </ul>
+            <div style="margin-top: 20px;">
+              <a class="btn btn-primary" style="width: 100%;" href="https://apps.apple.com/app/id6843149421" target="_blank" rel="noopener noreferrer">
+                <span>App Store でダウンロード</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sovereignty-banner" id="privacy">
+          🛡️ <strong>完全オフライン＆データ保護保証</strong>：SwapWakeは個人情報を一切収集せず、万一ダウングレードが発生した場合もグループ1のアラームは予定通り鳴動し、2つ目以降のシフトデータも<strong>削除されず読み取り専用で安全に保持</strong>されます。詳細は <a href="./privacy.html">プライバシーポリシー</a>・<a href="./support.html" id="faq">サポート＆よくある質問</a>・<a href="./terms.html">利用規約</a> をご覧ください。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="android-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="android-modal-heading" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div>
+          <span class="brand-badge">Android・Google Play 先行案内</span>
+          <h3 id="android-modal-heading" class="modal-title">SwapWake Android版 公開準備中</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-android-modal aria-label="閉じる">×</button>
+      </div>
+      <p class="modal-lead">
+        同一の純カレンダー周期エンジンを採用し、通信権限ゼロで動作するSwapWake Android版は現在Google Play公開準備中です。先行テスト案内をご希望の方はサポート窓口よりご連絡ください。
+      </p>
+      <div class="modal-steps">
+        <div class="modal-step">
+          <div class="modal-step-tag">登録不要・メールで簡単連絡</div>
+          <h4>Android版の公開通知を受け取る</h4>
+          <p>下のボタンからサポートページへ移動し、メールにてお気軽にお知らせください。</p>
+          <a class="btn btn-primary" href="./support.html">サポート窓口へ進む →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div>© 2026 SwapWake 交代勤務・シフト目覚まし・無断転載を禁じます。</div>
+      <div class="footer-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html">サポート＆よくある質問</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./terms.html">利用規約</a>
+        <a href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">公開フィードバック</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

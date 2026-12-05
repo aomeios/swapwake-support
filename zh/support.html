@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-page="support" data-page-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>SwapWake — 技術支援與常見問題中心</title>
+  <meta name="description" content="SwapWake 官方技術支援中心：輪班週期設定、單日臨時換班、離線國定假日與台灣彈性補班日、AlarmKit 鎖屏穿透與買斷恢復指南。">
+  <link rel="canonical" href="https://aomeios.github.io/swapwake-support/zh/support.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://aomeios.github.io/swapwake-support/zh/support.html">
+  <link rel="alternate" hreflang="en" href="https://aomeios.github.io/swapwake-support/en/support.html">
+  <link rel="alternate" hreflang="ja" href="https://aomeios.github.io/swapwake-support/ja/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://aomeios.github.io/swapwake-support/support.html">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="../assets/icon.png" alt="SwapWake 圖示">
+        <span>SwapWake</span>
+        <span class="brand-badge">技術支援</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">產品首頁</a>
+        <a href="./index.html#engine">四層裁決引擎</a>
+        <a href="./index.html#compare">差異比較</a>
+        <a href="./index.html#pricing">方案定價</a>
+        <a href="./support.html" class="active">技術支援</a>
+        <a href="./privacy.html">隱私權政策</a>
+        <a href="./terms.html">使用條款</a>
+      </nav>
+      <div class="lang-switcher" role="navigation" aria-label="語言切換">
+        <a href="./support.html" class="lang-btn active" data-set-lang="zh">繁體中文</a>
+        <a href="../en/support.html" class="lang-btn" data-set-lang="en">英文</a>
+        <a href="../ja/support.html" class="lang-btn" data-set-lang="ja">日文</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>技術支援與常見問題中心</h1>
+        <p>免註冊帳號即可直接透過電子郵件聯繫我們，或在下方即時搜尋輪班設定、單日換班、國定假日與買斷恢復解答。</p>
+      </div>
+
+      <div class="alert-info" role="note">
+        <h3><span>🛡️</span><span>100% 離線隱私保護提醒</span></h3>
+        <p>SwapWake 不設雲端伺服器，您的排班資料僅保存在手機本機。來信詢問時只需提供<strong>手機型號、系統版本（如 iOS 26.1 / iOS 18.7）與輪班設定步驟</strong>（或附上「備份與設定」匯出之穩定度 JSON），請勿夾帶含個人隱私之未遮罩圖片。</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 52px;">
+        <div class="card card-highlight">
+          <div class="card-icon">✉️</div>
+          <h3>官方客服信箱（免登入，推薦）</h3>
+          <p>點擊下方按鈕自動帶入回報範本，或直接寄信至 <code>aomeios.support@gmail.com</code>。</p>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px;">
+            <a class="btn btn-primary" data-mailto-template href="mailto:aomeios.support@gmail.com">撰寫支援信件（自動帶入範本）</a>
+            <button type="button" class="btn btn-outline" data-copy-email>複製信箱地址</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛠️</div>
+          <h3>公開問題追蹤與班表模板建議</h3>
+          <p>歡迎於 GitHub 公開支援區回報問題，或建議新增醫院／廠務專屬輪班模板與地區假日規則。</p>
+          <div style="margin-top: auto; padding-top: 20px;">
+            <a class="btn btn-outline" href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">開啟公開問題回報區 ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <section>
+        <div class="section-header" style="text-align: left; margin: 0 0 20px; max-width: none;">
+          <h2>常見問題解答（FAQ）</h2>
+        </div>
+        <div class="faq-search-wrap">
+          <input id="faq-search" type="search" class="faq-search" aria-label="搜尋常見問題" placeholder="搜尋常見問題（例如：做二休二、換班、補班日、靜音、二次確認、恢復購買、備份）...">
+        </div>
+        <div class="faq-list">
+          <details id="faq-cycles" class="faq-item" open>
+            <summary>問題一：SwapWake 支援哪些輪班週期？可以設定早晚班不同起床時間嗎？</summary>
+            <div class="faq-body">
+              <p>支援<strong>任意 1 至 366 天</strong>的純曆法循環！除了內建「做二休二（4 天）」、「做四休二（6 天）」、「做五休二（7 天）」、「三班輪替」與「Pitman 14 天」快速模板外，您也可以點選「自訂週期」逐日設定每一天為上班日或休假日，並為不同上班日指定專屬起床時間（例如第 1、2 天白班 06:30，第 3、4 天夜班 17:30）。</p>
+            </div>
+          </details>
+          <details id="faq-swap" class="faq-item">
+            <summary>問題二：臨時跟同事換一天班或請特休，修改後會把原本的循環週期弄亂嗎？</summary>
+            <div class="faq-body">
+              <p><strong>完全不會！</strong>請點擊首頁頂端的<strong>「明日臨時換班／休假（一鍵單日覆寫）」</strong>（Pro 用戶亦可點選「14 日覆寫月曆」指定未來任意日期），選擇「當日停響」、「改時響鈴」或「休假強制響鈴」。系統僅會覆寫該單一曆法日，絕不更動底層週期的起始錨點，隔天 100% 自動回歸原本班表。</p>
+            </div>
+          </details>
+          <details id="faq-holidays" class="faq-item">
+            <summary>問題三：國定假日自動跳過與台灣「彈性補班日」是如何運作的？需要連網嗎？</summary>
+            <div class="faq-body">
+              <p>全程<strong>零網路連線</strong>！SwapWake Pro 本機內建台灣（含人事行政總處公告之週六彈性補班日）、日本（國定假日與補休日）、美國、加拿大、英國、澳洲、紐西蘭與新加坡共 8 國離線假日規則。開啟「國定假日自動跳過」與「彈性補班日照常響鈴」後，紅字假日會連同預喚醒一併安靜跳過，補班週六則自動補響（若您是醫護或消防等國定假日仍須出勤之班別，只需保持關閉假日跳過即可）。</p>
+            </div>
+          </details>
+          <details id="faq-alarmkit" class="faq-item">
+            <summary>問題四：手機開靜音模式或「睡眠／勿擾專注模式」時，鬧鐘還會響嗎？舊款 iPhone 可用嗎？</summary>
+            <div class="faq-body">
+              <p>• <strong>iOS 26.1 以上機型</strong>：採用 Apple 原生 <code>AlarmKit</code> 系統級鬧鐘服務，只要首次開啟授權鬧鐘權限，即使開啟實體靜音鍵或專注模式，鎖定畫面仍會準時全螢幕穿透大聲響鈴。<br>• <strong>iOS 17.0～25.x 機型（如 iPhone XR）</strong>：自動切換為高優先本地日曆通知搭配內建穿透鈴聲，建議於系統設定將通知設為持續顯示並保持鈴聲音量。</p>
+            </div>
+          </details>
+          <details id="faq-gentle" class="faq-item">
+            <summary>問題五：什麼是「連環預喚醒」與「溫和二次清醒確認」？外宿沒帶條碼會不會卡死？</summary>
+            <div class="faq-body">
+              <p>針對夜班深睡慣性，Pro 版支援在主鬧鐘前設定預喚醒偏移（如提前 15 分鐘、5 分鐘先輕響喚醒淺眠），且單日停響時整組子鬧鐘會原子性一併取消。開啟「溫和二次清醒確認」後，按掉主鬧鐘 5 分鐘後會發送一則確認通知——60 秒內輕點「我已清醒」即解除，未確認才會觸發備援重響；<strong>我們永久禁止掃描實體條碼或搖晃小遊戲，外宿值班絕不卡死。</strong></p>
+            </div>
+          </details>
+          <details id="faq-restore" class="faq-item">
+            <summary>問題六：換新手機或重裝 App 後，如何恢復 Pro 終身買斷與備份班表？</summary>
+            <div class="faq-body">
+              <p>• <strong>恢復買斷權益</strong>：SwapWake Pro（<code>com.chris.swapwake.pro.lifetime</code>，NT$ 150 / $4.99 USD）為一次性買斷，絕無續訂扣款。換機後確認登入同一 Apple ID，點選首頁右上角<strong>「專業版 $4.99」→「恢復購買」</strong>即可免費還原。<br>• <strong>備份與還原班表</strong>：點選首頁左上角硬碟圖示開啟<strong>「備份與設定」</strong>，即可匯出或貼上還原完整排班 JSON 備份檔。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="copy-toast" class="toast" role="status" aria-live="polite">✓ 已複製信箱：aomeios.support@gmail.com</div>
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div>© 2026 SwapWake 輪班與國定假日排班鬧鐘 ‧ 保留一切權利。</div>
+      <div class="footer-links">
+        <a href="./index.html">首頁</a>
+        <a href="./support.html">技術支援與常見問題</a>
+        <a href="./privacy.html">隱私權政策</a>
+        <a href="./terms.html">使用條款</a>
+        <a href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">公開問題回報區</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

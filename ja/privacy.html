@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja" data-page="privacy" data-page-lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>SwapWake — プライバシーポリシー（完全オフライン・データ収集ゼロ）</title>
+  <meta name="description" content="SwapWake 公式プライバシーポリシー（iOS / Android対応）：アカウント登録不要、個人情報の収集ゼロ、広告・追跡SDKゼロ。">
+  <link rel="canonical" href="https://aomeios.github.io/swapwake-support/ja/privacy.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://aomeios.github.io/swapwake-support/zh/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://aomeios.github.io/swapwake-support/en/privacy.html">
+  <link rel="alternate" hreflang="ja" href="https://aomeios.github.io/swapwake-support/ja/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://aomeios.github.io/swapwake-support/privacy.html">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="../assets/icon.png" alt="SwapWake アイコン">
+        <span>SwapWake</span>
+        <span class="brand-badge">プライバシー</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./index.html#engine">4層判定エンジン</a>
+        <a href="./index.html#compare">機能比較</a>
+        <a href="./index.html#pricing">料金プラン</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html" class="active">プライバシー</a>
+        <a href="./terms.html">利用規約</a>
+      </nav>
+      <div class="lang-switcher" role="navigation" aria-label="言語切り替え">
+        <a href="../zh/privacy.html" class="lang-btn" data-set-lang="zh">繁体字中国語</a>
+        <a href="../en/privacy.html" class="lang-btn" data-set-lang="en">英語</a>
+        <a href="./privacy.html" class="lang-btn active" data-set-lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>SwapWake プライバシーポリシー</h1>
+        <p>最終更新日：2026-12-05・対象アプリ：SwapWake（iOS / Android、バンドルID <code>com.chris.swapwake</code>）</p>
+      </div>
+      <article class="prose">
+        <h2>1. 完全オフライン設計と個人情報収集ゼロ</h2>
+        <p>SwapWakeは交代勤務者向けに設計されたローカル完結型の目覚ましアプリです。<strong>アカウント登録は一切不要であり、シフトデータを収集する外部サーバーも運用していません。また、広告SDKや行動追跡・解析ツールも一切組み込んでいません（本公式サイトもトラッキングCookieや外部解析スクリプトを一切使用していません）。</strong></p>
+        <ul>
+          <li><strong>個人情報の非収集</strong>：氏名、メールアドレス、電話番号、位置情報、端末識別子、睡眠音声などを収集・送信・販売することは一切ありません。</li>
+          <li><strong>iOS プライバシーマニフェスト</strong>：iOS版の <code>PrivacyInfo.xcprivacy</code> では <code>NSPrivacyTracking = false</code> および収集データなしを宣言しており、端末内ストレージ（<code>UserDefaults</code>、アプリサンドボックス、およびウィジェット表示専用のApp Groupコンテナ）のみを使用します。</li>
+          <li><strong>Android 通信権限ゼロ</strong>：Android版は <code>AndroidManifest.xml</code> において <code>INTERNET</code> 権限を一切要求せず、<code>android:allowBackup="false"</code> により端末外への意図しない平文コピーを防止しています。</li>
+        </ul>
+
+        <h2>2. 使用するOS権限について</h2>
+        <ul>
+          <li><strong>アラームおよび通知権限</strong>：iOS 26.1以降ではApple標準の <code>AlarmKit</code>（iOS 17〜25ではローカル通知、Androidでは正確なアラーム）を端末内でのみ使用し、指定時刻の鳴動および停止5分後の起床確認通知にのみ利用します。</li>
+          <li><strong>マイク・カメラへのアクセスなし</strong>：就寝中の録音やカメラ撮影は一切行いません。</li>
+          <li><strong>端末内診断ログとJSONバックアップ</strong>：クラッシュ・フリーズ統計（<code>MetricKit</code> 等）およびシフトのJSONバックアップデータは端末内にのみ保存され、お客様ご自身が共有シートから書き出し操作を行った場合にのみ外部へ出力されます。</li>
+        </ul>
+
+        <h2>3. アプリ内課金（買い切り）</h2>
+        <ul>
+          <li><code>SwapWake Pro</code> 買い切り（<code>com.chris.swapwake.pro.lifetime</code>）の決済およびレシート署名検証は、Apple App Store（<code>StoreKit 2</code>）またはGoogle Playの公式システムによって直接処理されます。カード情報等が当アプリに渡ることはなく、機内モード起動時にもPro機能を維持するための検証済みステータスのみが端末内に保持されます。</li>
+        </ul>
+
+        <h2>4. データの削除およびお問い合わせ窓口</h2>
+        <ul>
+          <li>端末からSwapWakeをアンインストールすると、アプリ内に保存されたすべてのシフト設定・上書き履歴・診断ログは即座に削除されます。</li>
+          <li><strong>サポートセンター</strong>：<a href="./support.html">SwapWake サポート＆よくある質問ページ</a></li>
+          <li><strong>お問い合わせメール</strong>：<a href="mailto:aomeios.support@gmail.com">aomeios.support@gmail.com</a></li>
+        </ul>
+      </article>
+    </div>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div>© 2026 SwapWake 交代勤務・シフト目覚まし・無断転載を禁じます。</div>
+      <div class="footer-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html">サポート＆よくある質問</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./terms.html">利用規約</a>
+        <a href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">公開フィードバック</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

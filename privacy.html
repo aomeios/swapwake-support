@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-page="privacy" data-page-lang="en" data-root-gateway="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>SwapWake - Privacy Policy (100% Offline, Zero Data Collection)</title>
+  <meta name="description" content="Official SwapWake Privacy Policy for iOS and Android: zero accounts, zero personal data collection, zero tracking SDKs, and zero Android network permissions.">
+  <link rel="canonical" href="https://aomeios.github.io/swapwake-support/privacy.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://aomeios.github.io/swapwake-support/zh/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://aomeios.github.io/swapwake-support/en/privacy.html">
+  <link rel="alternate" hreflang="ja" href="https://aomeios.github.io/swapwake-support/ja/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://aomeios.github.io/swapwake-support/privacy.html">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/icon.png">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/icon.png" alt="SwapWake Icon">
+        <span>SwapWake</span>
+        <span class="brand-badge">Privacy Policy</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./index.html#engine">4-Layer Engine</a>
+        <a href="./index.html#compare">Why SwapWake</a>
+        <a href="./index.html#pricing">Pricing</a>
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html" class="active">Privacy</a>
+        <a href="./terms.html">Terms</a>
+      </nav>
+      <div class="lang-switcher" role="navigation" aria-label="Language Switcher">
+        <a href="./zh/privacy.html" class="lang-btn" data-set-lang="zh">Traditional Chinese</a>
+        <a href="./en/privacy.html" class="lang-btn active" data-set-lang="en">English</a>
+        <a href="./ja/privacy.html" class="lang-btn" data-set-lang="ja">Japanese</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>SwapWake Privacy Policy</h1>
+        <p>Last Updated: 2026-12-05 - Applies to SwapWake (iOS &amp; Android, Bundle ID <code>com.chris.swapwake</code>)</p>
+      </div>
+      <article class="prose">
+        <h2>1. 100% On-Device Architecture &amp; Zero Data Collection</h2>
+        <p>SwapWake is engineered as a strictly offline rotating shift alarm clock. <strong>We do not require user accounts, do not operate cloud servers that receive your schedule data, and embed zero third-party analytics, advertising, or behavioral tracking SDKs (this official website also uses zero tracking cookies and zero external scripts).</strong></p>
+        <ul>
+          <li><strong>Zero Personal Data Collected:</strong> We never collect, transmit, store, or sell your name, email address, phone number, location, device identifiers, or audio recordings.</li>
+          <li><strong>iOS Privacy Manifest:</strong> Our <code>PrivacyInfo.xcprivacy</code> declares <code>NSPrivacyTracking = false</code> and zero collected data types, using only standard on-device storage (<code>UserDefaults</code>, app sandbox, and a local App Group container solely for rendering the Home Screen Widget).</li>
+          <li><strong>Android Air-Gapped Manifest:</strong> The Android edition declares zero <code>INTERNET</code> permission and sets <code>android:allowBackup="false"</code> so your roster stays strictly inside local device storage.</li>
+        </ul>
+
+        <h2>2. System Permissions</h2>
+        <ul>
+          <li><strong>Alarms &amp; Local Notifications:</strong> Uses native Apple <code>AlarmKit</code> on iOS 26.1+ (local calendar notifications on iOS 17-25; Exact Alarms on Android) solely on-device to ring scheduled shift alarms and deliver optional 5-minute gentle awake checks.</li>
+          <li><strong>Zero Microphone or Camera Access:</strong> SwapWake never records overnight sleep audio or camera images.</li>
+          <li><strong>Local Diagnostics &amp; JSON Backups:</strong> On-device stability counters (including local <code>MetricKit</code> crash/hang summaries) and schedule JSON backups remain inside your local app sandbox unless you explicitly export or share them via the system share sheet.</li>
+        </ul>
+
+        <h2>3. In-App Purchases</h2>
+        <ul>
+          <li><code>SwapWake Pro Lifetime</code> (<code>com.chris.swapwake.pro.lifetime</code>) payments and cryptographic receipt verification are handled directly by Apple App Store (<code>StoreKit 2</code>) and Google Play Billing. SwapWake never sees or stores your payment card details; only a locally verified entitlement status is cached on-device for offline Airplane Mode reliability.</li>
+        </ul>
+
+        <h2>4. Data Deletion &amp; Contact</h2>
+        <ul>
+          <li>Uninstalling SwapWake from your device immediately removes all sandboxed shift groups, overrides, and diagnostic logs. Any JSON backup files you explicitly exported to external folders remain under your control.</li>
+          <li><strong>Support Center:</strong> <a href="./support.html">Visit SwapWake Support &amp; FAQ</a></li>
+          <li><strong>Privacy &amp; Support Email:</strong> <a href="mailto:aomeios.support@gmail.com">aomeios.support@gmail.com</a></li>
+        </ul>
+      </article>
+    </div>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div>© 2026 SwapWake Shift Work Alarm. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">Issue Tracker</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

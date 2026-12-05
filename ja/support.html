@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja" data-page="support" data-page-lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>SwapWake — サポート＆よくある質問（FAQ）</title>
+  <meta name="description" content="SwapWake 公式サポート窓口：シフト周期設定、単発シフト変更、日本の祝日スキップ、AlarmKit権限、買い切り復元の手順。">
+  <link rel="canonical" href="https://aomeios.github.io/swapwake-support/ja/support.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://aomeios.github.io/swapwake-support/zh/support.html">
+  <link rel="alternate" hreflang="en" href="https://aomeios.github.io/swapwake-support/en/support.html">
+  <link rel="alternate" hreflang="ja" href="https://aomeios.github.io/swapwake-support/ja/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://aomeios.github.io/swapwake-support/support.html">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="../assets/icon.png" alt="SwapWake アイコン">
+        <span>SwapWake</span>
+        <span class="brand-badge">サポート</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./index.html#engine">4層判定エンジン</a>
+        <a href="./index.html#compare">機能比較</a>
+        <a href="./index.html#pricing">料金プラン</a>
+        <a href="./support.html" class="active">サポート</a>
+        <a href="./privacy.html">プライバシー</a>
+        <a href="./terms.html">利用規約</a>
+      </nav>
+      <div class="lang-switcher" role="navigation" aria-label="言語切り替え">
+        <a href="../zh/support.html" class="lang-btn" data-set-lang="zh">繁体字中国語</a>
+        <a href="../en/support.html" class="lang-btn" data-set-lang="en">英語</a>
+        <a href="./support.html" class="lang-btn active" data-set-lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>サポート＆よくある質問（FAQ）</h1>
+        <p>ログイン不要でメールにて直接お問い合わせいただけます。シフト設定や祝日スキップ、購入の復元については以下のFAQもご活用ください。</p>
+      </div>
+
+      <div class="alert-info" role="note">
+        <h3><span>🛡️</span><span>オフライン保護に関するお願い</span></h3>
+        <p>SwapWakeにはクラウドサーバーがないため、シフトデータはお客様の端末内にのみ保存されています。お問い合わせの際は<strong>端末モデル、OSバージョン（例：iOS 26.1 / iOS 18.7）、再現手順</strong>をお知らせください。個人情報を含む画像の添付はお控えください。</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 52px;">
+        <div class="card card-highlight">
+          <div class="card-icon">✉️</div>
+          <h3>メールサポート（登録不要・推奨）</h3>
+          <p>下のボタンからテンプレート付きメールを起動するか、<code>aomeios.support@gmail.com</code> 宛に直接ご連絡ください。</p>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px;">
+            <a class="btn btn-primary" data-mailto-template href="mailto:aomeios.support@gmail.com">サポートへメールを送る</a>
+            <button type="button" class="btn btn-outline" data-copy-email>メールアドレスをコピー</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛠️</div>
+          <h3>公開イシュートラッカー＆機能要望</h3>
+          <p>不具合報告や新しいシフトテンプレートの要望はGitHubの公開窓口からも投稿いただけます。</p>
+          <div style="margin-top: auto; padding-top: 20px;">
+            <a class="btn btn-outline" href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">公開フィードバックを開く ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <section>
+        <div class="section-header" style="text-align: left; margin: 0 0 20px; max-width: none;">
+          <h2>よくある質問（FAQ）</h2>
+        </div>
+        <div class="faq-search-wrap">
+          <input id="faq-search" type="search" class="faq-search" aria-label="よくある質問を検索" placeholder="キーワード検索（例：2勤2休、シフト変更、祝日、消音、起床確認、復元、バックアップ）...">
+        </div>
+        <div class="faq-list">
+          <details id="faq-cycles" class="faq-item" open>
+            <summary>Q1. どのようなシフト周期に対応していますか？日勤と夜勤で別々の時刻を設定できますか？</summary>
+            <div class="faq-body">
+              <p><strong>1日〜366日</strong>までのあらゆるカレンダー周期に対応しています。「2勤2休（4日）」「4勤2休（6日）」「5勤2休（7日）」「3交代」「Pitman 14日」のプリセットに加え、カスタム周期では各出勤スロットごとに異なる起床時刻を自由に設定できます。</p>
+            </div>
+          </details>
+          <details id="faq-swap" class="faq-item">
+            <summary>Q2. 急なシフト交代や有給休暇を入れた場合、元のシフト周期はずれてしまいますか？</summary>
+            <div class="faq-body">
+              <p><strong>一切ずれません。</strong>ホーム画面上部の<strong>「明日の臨時変更」カプセル</strong>（Pro版では14日間カレンダーから任意の日付を選択可能）で「当日スキップ」「時刻変更」「休日強制鳴動」を選ぶと、その1日だけに上書きが適用され、翌日以降は自動的に元のシフト周期へ戻ります。</p>
+            </div>
+          </details>
+          <details id="faq-holidays" class="faq-item">
+            <summary>Q3. 日本の祝日や振替休日の自動スキップにはインターネット接続が必要ですか？</summary>
+            <div class="faq-body">
+              <p><strong>通信は一切不要です。</strong>SwapWake Proには日本の「国民の祝日」および振替休日を含む8地域の祝日ルールが端末内に収録されています。グループ設定で「祝日を自動スキップ」をオンにすると祝日のアラームが自動でオフになります（祝日も出勤する病院・消防シフトではオフのままご利用いただけます）。</p>
+            </div>
+          </details>
+          <details id="faq-alarmkit" class="faq-item">
+            <summary>Q4. マナーモード（消音）やおやすみモード中でもアラームは鳴りますか？</summary>
+            <div class="faq-body">
+              <p><strong>iOS 26.1以降</strong>の端末ではApple標準の <code>AlarmKit</code> システムアラームを使用するため、権限を許可していれば消音スイッチや集中モード中でもロック画面で全画面鳴動します。<strong>iOS 17.0〜25.x</strong>（iPhone XRなど）では内蔵アラーム音付きのローカル通知へ自動で切り替わります。</p>
+            </div>
+          </details>
+          <details id="faq-gentle" class="faq-item">
+            <summary>Q5. 「段階プレアラーム」と「5分後の起床確認」とは何ですか？</summary>
+            <div class="faq-body">
+              <p>Pro版では本アラームの15分前・5分前などに予告アラームを追加でき、休日スキップ時には予告アラームも一括でキャンセルされます。また「起床確認」を有効にすると、アラーム停止から5分後に確認通知が届き、60秒以内にタップしない場合のみバックアップアラームが再鳴動します。バーコード撮影等は不要なため、当直室や外泊先でも安心です。</p>
+            </div>
+          </details>
+          <details id="faq-restore" class="faq-item">
+            <summary>Q6. 機種変更後の「Pro買い切り」の復元や、シフトデータの引き継ぎ方法は？</summary>
+            <div class="faq-body">
+              <p>・<strong>購入の復元</strong>：SwapWake Pro（<code>com.chris.swapwake.pro.lifetime</code>、¥750 / $4.99 USD）は一度きりの買い切りです。同じApple IDでサインインした端末で右上の<strong>「Pro版 $4.99」→「購入を復元」</strong>をタップすると無料で復元されます。<br>・<strong>JSONバックアップ</strong>：ホーム画面左上のアイコンから「バックアップと設定」を開き、JSONテキストの書き出し・読み込みで簡単に引き継げます。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="copy-toast" class="toast" role="status" aria-live="polite">✓ コピーしました：aomeios.support@gmail.com</div>
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div>© 2026 SwapWake 交代勤務・シフト目覚まし・無断転載を禁じます。</div>
+      <div class="footer-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html">サポート＆よくある質問</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./terms.html">利用規約</a>
+        <a href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">公開フィードバック</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
