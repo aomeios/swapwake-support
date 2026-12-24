@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-page="licenses" data-page-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>SwapWake - Copyright &amp; Open Source Licenses</title>
+  <meta name="description" content="Official SwapWake copyright, original audio asset, statutory holiday source, trademark and open-source third-party license attributions for iOS, iPadOS and Android.">
+  <link rel="canonical" href="https://aomeios.github.io/swapwake-support/en/licenses.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://aomeios.github.io/swapwake-support/zh/licenses.html">
+  <link rel="alternate" hreflang="en" href="https://aomeios.github.io/swapwake-support/en/licenses.html">
+  <link rel="alternate" hreflang="ja" href="https://aomeios.github.io/swapwake-support/ja/licenses.html">
+  <link rel="alternate" hreflang="x-default" href="https://aomeios.github.io/swapwake-support/licenses.html">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="../assets/icon.png" alt="SwapWake Icon">
+        <span>SwapWake</span>
+        <span class="brand-badge">Licenses</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./index.html#engine">4-Layer Engine</a>
+        <a href="./index.html#compare">Why SwapWake</a>
+        <a href="./index.html#pricing">Pricing</a>
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./licenses.html" class="active">Licenses</a>
+      </nav>
+      <div class="lang-switcher" role="navigation" aria-label="Language Switcher">
+        <a href="../zh/licenses.html" class="lang-btn" data-set-lang="zh">Traditional Chinese</a>
+        <a href="./licenses.html" class="lang-btn active" data-set-lang="en">English</a>
+        <a href="../ja/licenses.html" class="lang-btn" data-set-lang="ja">Japanese</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>SwapWake Copyright &amp; Open Source Licenses</h1>
+        <p>Last Updated: 2026-12-24 - Applies to SwapWake (iOS / iPadOS / Android, <code>com.chris.swapwake</code>)</p>
+      </div>
+      <article class="prose">
+        <h2>1. Product Copyright, Original Synthesized Assets, Statutory Holiday Sources and Trademark Disclaimer</h2>
+        <p><strong>© 2026 SwapWake (AomeiOS). All rights reserved.</strong> Last updated: 2026-12-24. Applies to SwapWake on iOS, iPadOS and Android (<code>com.chris.swapwake</code>).</p>
+        <p><strong>Original mathematically synthesized audio:</strong> All built-in alarm and preview sounds - <code>default_penetrating_chime.wav</code>, <code>heavy_sleeper_pulse.wav</code>, <code>nurse_gentle_crescendo.wav</code>, and the in-memory <code>system_default</code> preview waveform - are 100% original. They were synthesized locally and offline from pure sine and overtone envelopes and rendered as 16 kHz 16-bit PCM WAV. Zero third-party music or sound samples. Zero cloud AI watermarks.</p>
+        <p><strong>Offline statutory public holidays and makeup workdays (<code>v2026.2-OFFICIAL</code>):</strong> The offline holiday and makeup-workday engine for eight regions (plus sub-jurisdictions) is a clean-room implementation based solely on publicly promulgated statutory calendar rules and the standard astronomical and Gregorian computus algorithms (Meeus/Jones/Butcher computus for Easter):</p>
+        <ul>
+          <li><code>TW</code>: Directorate-General of Personnel Administration (DGPA), Executive Yuan - Government Administrative Offices Calendar and the Act on Memorial Days and Festivals.</li>
+          <li><code>JP</code>: Cabinet Office of Japan - Act on National Holidays (including equinox estimation, substitute holidays and citizen holidays).</li>
+          <li><code>US</code>: United States federal statutory holidays (5 U.S.C. § 6103 / U.S. OPM observance rules).</li>
+          <li><code>CA</code>: Canada Labour Code Part III federal public holidays.</li>
+          <li><code>UK</code> (including <code>UK_SCT</code>, <code>UK_NIR</code>): Banking and Financial Dealings Act 1971 and GOV.UK published bank-holiday rules (Open Government Licence v3.0).</li>
+          <li><code>AU</code> (including <code>AU_NSW</code>, <code>AU_VIC</code>, <code>AU_QLD</code>, <code>AU_WA</code>, <code>AU_SA</code>, <code>AU_TAS</code>, <code>AU_ACT</code>, <code>AU_NT</code>): Fair Work Act 2009 National Employment Standards (NES) and state and territory public-holiday statutes.</li>
+          <li><code>NZ</code>: Holidays Act 2003 and Te Kāhui o Matariki Public Holiday Act 2022 (Matariki Act 2022).</li>
+          <li><code>SG</code>: Holidays Act 1998 and Ministry of Manpower (MOM) gazetted public holidays.</li>
+        </ul>
+        <p><strong>Platform trademarks and non-affiliation:</strong> Apple, App Store, iPhone, iPad, iOS, AlarmKit, WidgetKit and StoreKit are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC. SwapWake is an independent product and is not affiliated with, sponsored by, or endorsed by Apple Inc. or Google LLC.</p>
+
+        <h2>2. Third-Party and Open-Source Component Attributions (Android and iOS; No GPL, LGPL or AGPL Copyleft Components)</h2>
+        <p>No GPL, LGPL, or AGPL components are linked or distributed in SwapWake release binaries. The attributions below match <code>THIRD_PARTY_NOTICES.md</code>:</p>
+        <ul>
+          <li><strong>Kotlin Standard Library and Kotlin Multiplatform (KMP) Runtime (Android and iOS):</strong> <code>org.jetbrains.kotlin:kotlin-stdlib:2.2.10</code>, <code>kotlinx-coroutines-core</code> / <code>kotlinx-coroutines-android:1.10.2</code>, <code>kotlinx-datetime:0.6.2</code>, <code>kotlinx-serialization-core</code> / <code>kotlinx-serialization-json:1.8.1</code>, <code>atomicfu:0.26.1</code>, <code>org.jetbrains:annotations:23.0.0</code>. Copyright (c) 2010-2026 JetBrains s.r.o. and Kotlin Programming Language contributors. License: Apache License, Version 2.0.</li>
+          <li><strong>Android Jetpack, Jetpack Compose and Material 3 Runtime (Android):</strong> Compose BOM <code>2026.02.01</code> / <code>1.10.4</code>, <code>androidx.compose.material3:material3:1.4.0</code>, and AndroidX modules including activity-compose, core-ktx, lifecycle, fragment-ktx, savedstate, window, collection, annotation, profileinstaller, emoji2, transition, documentfile, concurrent-futures, startup-runtime, tracing and graphics-path. Copyright (c) The Android Open Source Project / Google LLC. License: Apache License, Version 2.0.</li>
+          <li><strong>Google Play Billing Library and Play Services Base Client Interfaces (Android):</strong> <code>com.android.billingclient:billing</code> / <code>billing-ktx:8.3.0</code>, and transitive base interfaces <code>play-services-base</code>, <code>play-services-basement</code>, <code>play-services-tasks</code>, <code>play-services-location</code> and <code>play-services-places-placereport</code>. Copyright (c) Google LLC. License: Android Software Development Kit License Agreement.</li>
+          <li><strong>Google Android DataTransport, Firebase Encoders and Guava ListenableFuture (Android, via Google Play Billing):</strong> <code>transport-api:3.0.0</code> / <code>transport-runtime:3.1.8</code> / <code>transport-backend-cct:3.1.8</code>, <code>firebase-encoders</code>, and <code>com.google.guava:listenablefuture:1.0</code>. Copyright (c) Google LLC / The Guava Authors. License: Apache License, Version 2.0.</li>
+          <li><strong>Jakarta Inject, JSR-330, JSpecify and FindBugs JSR-305 Annotations (Android, transitive annotations):</strong> <code>jakarta.inject:jakarta.inject-api</code> - Eclipse Jakarta Dependency Injection project, with its upstream NOTICE. <code>javax.inject:javax.inject:1</code> (JSR-330 Expert Group), <code>org.jspecify:jspecify:1.0.0</code> (The JSpecify Authors), and <code>com.google.code.findbugs:jsr305</code> (JSR-305 expert group). Licenses: Apache License, Version 2.0, and BSD 3-Clause for JSR-305.</li>
+          <li><strong>Protocol Buffers Runtime (Android, transitive via Google Play Billing):</strong> Copyright (c) 2008, Google Inc. All rights reserved. License: BSD 3-Clause License.</li>
+          <li><strong>Animal Sniffer and Checker Framework Annotations (Android, embedded annotations):</strong> License: MIT License.</li>
+          <li><strong>Apple iOS / iPadOS System SDK Frameworks (iOS):</strong> <code>SwiftUI</code>, <code>AlarmKit</code> (weak-linked on iOS 26+), <code>ActivityKit</code>, <code>AppIntents</code>, <code>BackgroundTasks</code>, <code>StoreKit</code>, <code>WidgetKit</code>, <code>MetricKit</code>, <code>AVFoundation</code> and <code>UserNotifications</code>, dynamically linked under the Apple SDK license and the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard EULA</a>.</li>
+        </ul>
+
+        <h2>3. Full Official English License Texts (100% Self-Hosted and Available Offline)</h2>
+        <p>The complete official English texts of the following three licenses are reproduced below in full, self-hosted for offline reading:</p>
+        <h3>Protocol Buffers BSD 3-Clause License</h3>
+        <pre class="license-pre">Copyright (c) 2008, Google Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+</pre>
+        <h3>MIT License (Animal Sniffer &amp; Checker Framework Annotations)</h3>
+        <pre class="license-pre">Animal Sniffer Annotations
+Copyright (c) 2008 Kohsuke Kawaguchi and codehaus.org
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Checker Framework Annotations
+Copyright various authors. Distributed under the MIT License.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre>
+        <h3>Apache License, Version 2.0, January 2004</h3>
+        <pre class="license-pre">Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      &quot;control&quot; means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      &quot;Source&quot; form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      &quot;Object&quot; form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      &quot;Work&quot; shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      &quot;Contribution&quot; shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+      &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets &quot;[]&quot;
+      replaced with your own identifying information. (Don&#x27;t include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same &quot;printed page&quot; as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+</pre>
+      </article>
+    </div>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div>© 2026 SwapWake Shift Work Alarm. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./licenses.html">Open Source Licenses</a>
+        <a href="https://github.com/aomeios/swapwake-support/issues" target="_blank" rel="noopener noreferrer">Issue Tracker</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
