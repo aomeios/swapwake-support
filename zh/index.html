@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline'; script-src 'self';">
   <title>SwapWake — 3 秒搞定做二休二、單日換班與國定假日跳過的離線輪班鬧鐘</title>
   <meta name="description" content="SwapWake 專為醫護、消防、科技廠務與門市輪班工作者打造：支援任意 1–366 天純曆法循環、明日一鍵換班覆寫、8 國離線國定假日與台灣彈性補班日、iOS AlarmKit 鎖屏穿透與 $4.99 終身買斷。">
   <link rel="canonical" href="https://aomeios.github.io/swapwake-support/zh/">
@@ -11,8 +11,19 @@
   <link rel="alternate" hreflang="en" href="https://aomeios.github.io/swapwake-support/en/">
   <link rel="alternate" hreflang="ja" href="https://aomeios.github.io/swapwake-support/ja/">
   <link rel="alternate" hreflang="x-default" href="https://aomeios.github.io/swapwake-support/">
-  <link rel="icon" type="image/png" href="../assets/favicon.png">
-  <link rel="apple-touch-icon" href="../assets/icon.png">
+  
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png?v=2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SwapWake — 3 秒搞定做二休二、單日換班與國定假日跳過的離線輪班鬧鐘">
+  <meta property="og:description" content="SwapWake 專為醫護、消防、科技廠務與門市輪班工作者打造：支援任意 1–366 天純曆法循環、明日一鍵換班覆寫、8 國離線國定假日與台灣彈性補班日、iOS AlarmKit 鎖屏穿透與 $4.99 終身買斷。">
+  <meta property="og:url" content="https://aomeios.github.io/swapwake-support/zh/">
+  <meta property="og:image" content="https://aomeios.github.io/swapwake-support/assets/og-zh.png?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aomeios.github.io/swapwake-support/assets/og-zh.png?v=2">
   <link rel="stylesheet" href="../assets/styles.css">
   <script src="../assets/site.js" defer></script>
 </head>
@@ -20,7 +31,7 @@
   <header class="navbar">
     <div class="nav-inner">
       <a href="./index.html" class="brand">
-        <img src="../assets/icon.png" alt="SwapWake 圖示">
+        <img src="../assets/icon.png?v=2" alt="SwapWake 圖示">
         <span>SwapWake</span>
         <span class="brand-badge">100% 離線零廣告</span>
       </a>
@@ -44,7 +55,7 @@
   <main>
     <section class="hero">
       <div class="container">
-        <img src="../assets/icon.png" alt="SwapWake 標誌" class="hero-icon">
+        <img src="../assets/icon.png?v=2" alt="SwapWake 標誌" class="hero-icon">
         <div>
           <span class="eyebrow">⏰ iOS AlarmKit 鎖屏穿透 ‧ 純曆法零偏移 ‧ 單次買斷零訂閱</span>
         </div>
@@ -56,15 +67,15 @@
           <a class="btn btn-primary" href="https://apps.apple.com/app/id6843149421" target="_blank" rel="noopener noreferrer">
             <span>App Store 立即下載（iOS）</span>
           </a>
-          <a class="btn btn-play" href="#android-modal" data-open-android-modal>
+          <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.chris.swapwake" target="_blank" rel="noopener noreferrer">
             <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none">
               <path d="M4.5 3.4c-.3.32-.5.8-.5 1.4v14.4c0 .6.2 1.08.5 1.4l.08.07L13.1 12.1v-.2L4.58 3.33l-.08.07z" fill="#34d399"/>
               <path d="M15.94 14.95l-2.84-2.85v-.2l2.84-2.85.07.04 3.36 1.91c.96.54.96 1.43 0 1.98l-3.36 1.91-.07.06z" fill="#fbbf24"/>
               <path d="M16.01 14.89L13.1 12 4.5 20.6c.32.34.84.38 1.44.04l10.07-5.75z" fill="#f43f5e"/>
               <path d="M16.01 9.11L5.94 3.36C5.34 3.02 4.82 3.06 4.5 3.4L13.1 12l2.91-2.89z" fill="#38bdf8"/>
             </svg>
-            <span>Google Play 取得（Android）</span>
-            <span class="btn-badge">即將開放</span>
+            <span>Google Play 立即下載（Android）</span>
+            <span class="btn-badge">正式上架</span>
           </a>
           <a class="btn btn-outline" href="./support.html">
             <span>技術支援與常見問題 →</span>
@@ -153,6 +164,40 @@
             <div class="card-icon">🛡️</div>
             <h3>痛點六：背景錄音耗電與隱私外洩</h3>
             <p>堅持不碰整夜麥克風錄音監測、不塞廣告追蹤套件；Android 版零網路權限，雙平台支援本機 JSON 完整備份與還原。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="video-guide" class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-header">
+          <h2>官方實機導覽與 16 章完整使用說明書</h2>
+          <p>全片由真人自然語速逐章帶看：從 3 秒套用做二休二範本、明日一鍵換班覆寫到 18 區離線國定假日自動跳過（內附英／繁中／日三語 CC 字幕）。</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <span class="plan-pill">完整 16 章逐步教學（Ch.00–Ch.15）</span>
+            <h3 style="margin-top: 10px; margin-bottom: 14px;">SwapWake 全功能實機操作說明書</h3>
+            <div style="position: relative; width: 100%; padding-top: 56.25%; border-radius: 14px; overflow: hidden; border: 1px solid rgba(251,146,60,0.38); background: #0c0b16;">
+              <iframe src="https://www.youtube-nocookie.com/embed/OwroQGzr5Ys?rel=0" title="SwapWake 全功能實機操作說明書" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div style="margin-top: 14px;">
+              <a class="btn btn-outline" style="width: 100%;" href="https://www.youtube.com/watch?v=OwroQGzr5Ys" target="_blank" rel="noopener noreferrer">在 YouTube 開啟完整章節時間軸 →</a>
+            </div>
+          </div>
+          <div class="card">
+            <span class="plan-pill">15 秒核心亮點短片</span>
+            <h3 style="margin-top: 10px; margin-bottom: 14px;">見紅自動跳過・補班自動補響・零月費訂閱</h3>
+            <div style="position: relative; width: 100%; padding-top: 56.25%; border-radius: 14px; overflow: hidden; border: 1px solid rgba(45,212,191,0.35); background: #0c0b16;">
+              <iframe src="https://www.youtube-nocookie.com/embed/mnZ4SA7kd7s?rel=0" title="見紅自動跳過・補班自動補響・零月費訂閱" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div style="margin-top: 14px;">
+              <a class="btn btn-play" style="width: 100%;" href="https://play.google.com/store/apps/details?id=com.chris.swapwake" target="_blank" rel="noopener noreferrer">
+                <span>Google Play</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -284,6 +329,7 @@
               <a class="btn btn-primary" style="width: 100%;" href="https://apps.apple.com/app/id6843149421" target="_blank" rel="noopener noreferrer">
                 <span>前往 App Store 下載體驗</span>
               </a>
+              <a class="btn btn-play" style="width: 100%; margin-top: 10px;" href="https://play.google.com/store/apps/details?id=com.chris.swapwake" target="_blank" rel="noopener noreferrer"><span>前往 Google Play 下載（Android）</span></a>
             </div>
           </div>
         </div>
@@ -294,28 +340,6 @@
       </div>
     </section>
   </main>
-
-  <div id="android-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="android-modal-heading" aria-hidden="true">
-    <div class="modal-card">
-      <div class="modal-top">
-        <div>
-          <span class="brand-badge">Android ‧ Google Play 搶先體驗</span>
-          <h3 id="android-modal-heading" class="modal-title">SwapWake Android 版封閉測試招募</h3>
-        </div>
-        <button type="button" class="modal-close" data-close-android-modal aria-label="關閉">×</button>
-      </div>
-      <p class="modal-lead">
-        SwapWake 雙平台採用同源純曆法排班核心打造，Android 版（零網路權限、支援精準鬧鐘鎖屏全螢幕喚醒）正準備開放 Google Play 測試。歡迎來信預約測試通知！
-      </p>
-      <div class="modal-steps">
-        <div class="modal-step">
-          <div class="modal-step-tag">免註冊帳號 ‧ 直接信箱聯繫</div>
-          <h4>預約 Android 測試通知</h4>
-          <p>點擊下方按鈕前往支援中心寄信告訴我們，開放下載時將第一時間通知您。</p>
-          <a class="btn btn-primary" href="./support.html">前往技術支援中心聯繫我們 →</a>
-        </div>
-      </div>
-    </div>
   </div>
   <footer class="footer" id="contact">
     <div class="container footer-inner">
