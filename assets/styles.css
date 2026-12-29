@@ -498,10 +498,11 @@ main {
   margin-bottom: 10px;
 }
 .price-tag {
-  font-size: 2.2rem;
+  font-size: 1.85rem;
+  line-height: 1.25;
   font-weight: 800;
   color: var(--accent-strong);
-  margin: 8px 0 4px;
+  margin: 8px 0 6px;
 }
 .price-tag small {
   font-size: 0.92rem;
